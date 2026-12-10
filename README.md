@@ -35,6 +35,4 @@ Open the link above. Each page is a self-contained HTML file, so it also works o
 
 © 2026 Rehioui Soufiyan. All rights reserved.
 
-You're welcome to explore this code. If you'd like to use, adapt, or share it, please get in touch first: rehiouisoufiyan@gmail.com
-
 If this work helps you, please cite it or link back to this repository.
